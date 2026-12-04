@@ -30,3 +30,5 @@ Source Code → GitHub Actions → GHCR → Nomad → Loki
 ## Project Status
 
 Phase 1: Repository setup and source control.
+# devops-intern-final
+Internship Final Assessment
